@@ -29,7 +29,7 @@ It reads the CSV that **WooCommerce → Products → Export** produces.
 | Sale price | One active "WooCommerce sale prices" price list, so the storefront shows the discount |
 | Stock / In stock? | Inventory levels at the store's stock location (0 when out of stock) |
 | `Drinks > Lemonade` categories | Nested product categories, created if missing |
-| Tags, images, published / draft | Tags, images and thumbnail, product status |
+| Tags, images (comma-separated URLs), published / draft | Tags, images and thumbnail, product status |
 | HTML description | Plain text |
 | WooCommerce IDs | `metadata.woocommerce_id` on products and variants, so the import is traceable |
 
@@ -74,3 +74,14 @@ Medusa's DTC starter (a pnpm/Turborepo monorepo); its original README is in [doc
 - `apps/backend/src/scripts/import-woocommerce.ts` – the import script
 - `apps/backend/data/woocommerce-sample.csv` – a sample WooCommerce export (fictional products)
 - `apps/storefront/` – the Next.js storefront
+
+The clothing products in the store come from Medusa's own demo seed; the drinks are the imported WooCommerce products.
+
+## Photo credits
+
+Product photos are from [Unsplash](https://unsplash.com), hotlinked from the sample export:
+[Julia D'Alkmin](https://unsplash.com/@jdalkmin) (Sparkling Lemonade),
+[Lachlan Wang](https://unsplash.com/@lachlanwang) (Peach Iced Tea),
+[Jay Gajjar](https://unsplash.com/@jaygajjar) (Yerba Mate Cola),
+[Dolshyne](https://unsplash.com/@dolshyne) (Tasting Box),
+[Kajetan Powolny](https://unsplash.com/@brutalgeometric) (Logo Glass).

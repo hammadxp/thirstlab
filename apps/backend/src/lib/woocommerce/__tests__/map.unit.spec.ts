@@ -69,6 +69,8 @@ describe('planImport', () => {
     expect(byTitle('Sparkling Lemonade').categories).toEqual([['Drinks', 'Lemonade']])
     expect(byTitle('Tasting Box (6 bottles)').categories).toEqual([['Gifts'], ['Drinks']])
     expect(byTitle('Logo Glass').published).toBe(false)
+    expect(byTitle('Sparkling Lemonade').images).toHaveLength(1)
+    expect(byTitle('Sparkling Lemonade').images[0]).toMatch(/^https:\/\/images\.unsplash\.com\//)
     expect(byTitle('Sparkling Lemonade').description).toBe(
       'Our sparkling lemonade is made with real lemon juice, cane sugar and nothing else.\nBest served "ice cold", obviously.'
     )
