@@ -1,0 +1,13 @@
+ID,Type,SKU,Name,Published,Short description,Description,In stock?,Stock,Weight (kg),Sale price,Regular price,Categories,Tags,Images,Parent,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global,Attribute 2 name,Attribute 2 value(s),Attribute 2 visible,Attribute 2 global
+101,variable,LEMON,Sparkling Lemonade,1,"Real lemons, a little fizz.","<p>Our sparkling lemonade is made with <strong>real lemon juice</strong>, cane sugar and nothing else.</p><p>Best served ""ice cold"", obviously.</p>",1,,,,,"Drinks > Lemonade",bestseller,,,Size,"330 ml, 1 L",1,1,Flavour,"Classic, Raspberry",1,1
+102,variation,LEMON-330-CLASSIC,Sparkling Lemonade - 330 ml / Classic,1,,,1,240,0.36,,2.90,,,,id:101,Size,330 ml,,1,Flavour,Classic,,1
+103,variation,LEMON-330-RASP,Sparkling Lemonade - 330 ml / Raspberry,1,,,1,120,0.36,2.50,2.90,,,,id:101,Size,330 ml,,1,Flavour,Raspberry,,1
+104,variation,LEMON-1L-CLASSIC,Sparkling Lemonade - 1 L / Classic,1,,,1,80,1.05,,6.50,,,,id:101,Size,1 L,,1,Flavour,Classic,,1
+105,variation,LEMON-1L-RASP,Sparkling Lemonade - 1 L / Raspberry,1,,,0,0,1.05,,6.50,,,,id:101,Size,1 L,,1,Flavour,Raspberry,,1
+110,variable,ICETEA,Peach Iced Tea,1,Cold-brewed black tea with peach.,"<p>Cold-brewed for 12 hours, then mixed with peach purée.</p>",1,,,,,"Drinks > Iced Tea",new-arrival,,,Size,"330 ml, 1 L",1,1,,,,
+111,variation,ICETEA-330,Peach Iced Tea - 330 ml,1,,,1,300,0.36,,3.20,,,,ICETEA,Size,330 ml,,1,,,,
+112,variation,ICETEA-1L,Peach Iced Tea - 1 L,1,,,1,60,1.05,,6.90,,,,ICETEA,Size,1 L,,1,,,,
+120,simple,MATE-500,Yerba Mate Cola,1,Caffeine without the crash.,"<ul><li>Natural caffeine from mate</li><li>Less sugar than regular cola</li></ul>",1,150,0.55,,3.50,"Drinks > Energy","new-arrival, vegan",,,,,,,,,,
+130,simple,GIFTBOX-6,Tasting Box (6 bottles),1,One of everything.,"<p>Six bottles to find your favourite: 2× lemonade, 2× iced tea, 2× mate.</p>",1,25,2.4,17.90,19.90,"Gifts, Drinks",bestseller,,,,,,,,,,
+140,simple,GLASS,Logo Glass,0,Coming soon.,,1,,0.3,,8.00,Merch,,,,,,,,,,,
+150,external,,Our Drinks at Your Supermarket,1,,,1,,,,,Drinks,,,,,,,,,,,
